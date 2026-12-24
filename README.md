@@ -4,7 +4,9 @@
 [![All Contributors](https://img.shields.io/badge/all_contributors-4-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
+<!-- 
 # <div align="center"><img src="https://raw.githubusercontent.com/YoshithaRathnayake/NEW-YOSHITHA-WEBSITE/main/assets/img/Yoshitha%20Rathnayake%201.png" width="300px"></div>
+-->
 
 - This Github repository explores the website of a Basic Calculator made by Yoshitha Rathnayake.
 - This website shows a preview of my Calculator. 
